@@ -133,10 +133,10 @@
           </div>
           <div class="md:col-span-8 space-y-4 text-xs md:text-sm leading-relaxed text-poster-text-bright border-l border-poster-line pl-6 transition-colors duration-300">
             <p>
-              你好！我是Linvin！一位mc玩家，对<span class="text-poster-ice font-bold">储电</span>稍有研究。
+              A guy who play<span class="text-poster-ice font-bold">rhythm games</span>.
             </p>
             <p class="text-poster-text-muted text-xs flex items-center gap-1 transition-colors duration-300">
-              <span>&gt; 对全栈，web开发也稍有钻研</span><span class="animate-[blink_1s_infinite] text-poster-ice">█</span>
+              <span>&gt; Still learning</span><span class="animate-[blink_1s_infinite] text-poster-ice">█</span>
             </p>
 
             <div class="pt-2 flex flex-wrap gap-3 select-none">
@@ -373,9 +373,9 @@ const handleBgClick = (e) => {
 }
 
 const friends = ref([
-  { name: 'OpenST Portal', bio: 'Minecraft 优秀储电技术档案馆', url: 'https://openstmc.com' },
-  { name: 'GTMC wiki', bio: 'Minecraft 高质量wiki', url: 'https://beta.techmc.wiki' },
-  { name: '4rcadia blog', bio: '阿卡迪亚的博客', url: 'https://blog.arcadia.moe'},
+  { name: 'OpenST Portal', bio: 'OpenST archive', url: 'https://openstmc.com' },
+  { name: 'GTMC wiki', bio: 'GTMC', url: 'https://beta.techmc.wiki' },
+  { name: '4rcadia blog', bio: 'Arcadi4!', url: 'https://blog.arcadia.moe'},
 ])
 
 const initTheme = () => {
